@@ -1,0 +1,19 @@
+{
+  "task_id": "ecommerce_product_overlapping_text_seed_300",
+  "template_name": "ecommerce_product",
+  "defect_type": "overlapping_text",
+  "difficulty": "medium",
+  "layout_variant": "compact_stacked",
+  "visual_variations": [
+    "layout:compact_stacked",
+    "similar_distractor_elements",
+    "small_low_contrast_labels"
+  ],
+  "question": "Are any text elements visibly overlapping on the product page?",
+  "expected_answer": "Yes. The Unit Price text visibly overlaps the Product Title.",
+  "screenshot_path": "data/tasks/ecommerce_product_overlapping_text_seed_300.png",
+  "random_seed": 300,
+  "affected_element": "Product Title and Unit Price text",
+  "correct_value": "No overlap; Product Title and Unit Price are cleanly separated",
+  "displayed_value": "Unit Price text visibly overlaps the Product Title"
+}

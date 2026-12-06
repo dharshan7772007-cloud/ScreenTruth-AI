@@ -1,0 +1,20 @@
+{
+  "task_id": "analytics_dashboard_incorrect_information_seed_400",
+  "template_name": "analytics_dashboard",
+  "defect_type": "incorrect_information",
+  "difficulty": "hard",
+  "layout_variant": "top_nav_compact",
+  "visual_variations": [
+    "layout:top_nav_compact",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude"
+  ],
+  "question": "Does the Total Monthly Revenue KPI card match the Combined Ledger Total?",
+  "expected_answer": "No. The KPI card displays $98,900, whereas the correct combined revenue is $98,000.",
+  "screenshot_path": "data/tasks/analytics_dashboard_incorrect_information_seed_400.png",
+  "random_seed": 400,
+  "affected_element": "Total Monthly Revenue KPI",
+  "correct_value": "$98,000",
+  "displayed_value": "$98,900"
+}

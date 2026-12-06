@@ -1,0 +1,20 @@
+{
+  "task_id": "hotel_booking_incorrect_information_seed_400",
+  "template_name": "hotel_booking",
+  "defect_type": "incorrect_information",
+  "difficulty": "hard",
+  "layout_variant": "dense_summary",
+  "visual_variations": [
+    "layout:dense_summary",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude"
+  ],
+  "question": "Does the displayed Total Stay Price equal the nightly room subtotal plus taxes and fees?",
+  "expected_answer": "No. The displayed Total Stay Price is $811, whereas the correct total is $792.",
+  "screenshot_path": "data/tasks/hotel_booking_incorrect_information_seed_400.png",
+  "random_seed": 400,
+  "affected_element": "Total Stay Price",
+  "correct_value": "$792",
+  "displayed_value": "$811"
+}

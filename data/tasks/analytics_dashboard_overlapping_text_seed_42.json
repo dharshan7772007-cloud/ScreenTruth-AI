@@ -1,0 +1,12 @@
+{
+  "task_id": "analytics_dashboard_overlapping_text_seed_42",
+  "template_name": "analytics_dashboard",
+  "defect_type": "overlapping_text",
+  "question": "Are any text elements visibly overlapping in the analytics KPI cards?",
+  "expected_answer": "Yes. The Total Monthly Revenue value visibly overlaps its KPI label.",
+  "screenshot_path": "data/tasks/analytics_dashboard_overlapping_text_seed_42.png",
+  "random_seed": 42,
+  "affected_element": "Total Monthly Revenue label and KPI metric value",
+  "correct_value": "No overlap; KPI label and metric value are cleanly separated",
+  "displayed_value": "Total Monthly Revenue metric value visibly overlaps its KPI label"
+}

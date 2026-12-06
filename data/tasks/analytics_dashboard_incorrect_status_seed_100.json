@@ -1,0 +1,15 @@
+{
+  "task_id": "analytics_dashboard_incorrect_status_seed_100",
+  "template_name": "analytics_dashboard",
+  "defect_type": "incorrect_status",
+  "difficulty": "easy",
+  "layout_variant": "standard",
+  "visual_variations": [],
+  "question": "Does the top system status indicator match the healthy cluster telemetry on the dashboard?",
+  "expected_answer": "No. The status badge displays 'System Offline' instead of 'Operational'.",
+  "screenshot_path": "data/tasks/analytics_dashboard_incorrect_status_seed_100.png",
+  "random_seed": 100,
+  "affected_element": "System Status Indicator",
+  "correct_value": "Operational",
+  "displayed_value": "System Offline"
+}

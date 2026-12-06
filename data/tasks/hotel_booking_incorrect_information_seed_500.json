@@ -1,0 +1,21 @@
+{
+  "task_id": "hotel_booking_incorrect_information_seed_500",
+  "template_name": "hotel_booking",
+  "defect_type": "incorrect_information",
+  "difficulty": "hard",
+  "layout_variant": "dense_summary",
+  "visual_variations": [
+    "layout:dense_summary",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude",
+    "complex_multi_part_question"
+  ],
+  "question": "Check the hotel price breakdown: what Total Stay Price is displayed, what is the true sum of the room subtotal plus taxes and fees, and do they match?",
+  "expected_answer": "Mismatch: The displayed Total Stay Price is $844, whereas the correct total is $830.",
+  "screenshot_path": "data/tasks/hotel_booking_incorrect_information_seed_500.png",
+  "random_seed": 500,
+  "affected_element": "Total Stay Price",
+  "correct_value": "$830",
+  "displayed_value": "$844"
+}

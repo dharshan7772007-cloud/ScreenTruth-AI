@@ -1,0 +1,21 @@
+{
+  "task_id": "hotel_booking_incorrect_status_seed_500",
+  "template_name": "hotel_booking",
+  "defect_type": "incorrect_status",
+  "difficulty": "hard",
+  "layout_variant": "dense_summary",
+  "visual_variations": [
+    "layout:dense_summary",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude",
+    "complex_multi_part_question"
+  ],
+  "question": "What status does the room availability indicator display, and does it match the remaining rooms count on the booking card?",
+  "expected_answer": "Status mismatch: The availability indicator displays 'Sold Out' instead of 'Available' despite rooms remaining at this rate.",
+  "screenshot_path": "data/tasks/hotel_booking_incorrect_status_seed_500.png",
+  "random_seed": 500,
+  "affected_element": "Room Availability Badge",
+  "correct_value": "Available",
+  "displayed_value": "Sold Out"
+}

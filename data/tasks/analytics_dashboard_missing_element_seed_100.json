@@ -1,0 +1,15 @@
+{
+  "task_id": "analytics_dashboard_missing_element_seed_100",
+  "template_name": "analytics_dashboard",
+  "defect_type": "missing_element",
+  "difficulty": "easy",
+  "layout_variant": "standard",
+  "visual_variations": [],
+  "question": "Is the 'Export Report' button visible in the dashboard header?",
+  "expected_answer": "No. The 'Export Report' button is missing from the dashboard header.",
+  "screenshot_path": "data/tasks/analytics_dashboard_missing_element_seed_100.png",
+  "random_seed": 100,
+  "affected_element": "Export Report button",
+  "correct_value": "Visible ('Export Report' header button present)",
+  "displayed_value": "Missing ('Export Report' button absent from header)"
+}

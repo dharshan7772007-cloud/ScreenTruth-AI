@@ -1,0 +1,15 @@
+{
+  "task_id": "hotel_booking_incorrect_status_seed_100",
+  "template_name": "hotel_booking",
+  "defect_type": "incorrect_status",
+  "difficulty": "easy",
+  "layout_variant": "standard",
+  "visual_variations": [],
+  "question": "Does the hotel availability badge match the remaining rooms listed on the booking card?",
+  "expected_answer": "No. The availability badge displays 'Sold Out' instead of 'Available' despite rooms being left.",
+  "screenshot_path": "data/tasks/hotel_booking_incorrect_status_seed_100.png",
+  "random_seed": 100,
+  "affected_element": "Room Availability Badge",
+  "correct_value": "Available",
+  "displayed_value": "Sold Out"
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "analytics_dashboard_missing_element_seed_500",
+  "template_name": "analytics_dashboard",
+  "defect_type": "missing_element",
+  "difficulty": "hard",
+  "layout_variant": "sidebar_right",
+  "visual_variations": [
+    "layout:sidebar_right",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude",
+    "complex_multi_part_question"
+  ],
+  "question": "Which primary header action button for exporting the full report is missing from the dashboard header, and what other controls appear in the header?",
+  "expected_answer": "Missing element: The 'Export Report' button is missing from the dashboard header, while other header controls remain visible.",
+  "screenshot_path": "data/tasks/analytics_dashboard_missing_element_seed_500.png",
+  "random_seed": 500,
+  "affected_element": "Export Report button",
+  "correct_value": "Visible ('Export Report' header button present)",
+  "displayed_value": "Missing ('Export Report' button absent from header)"
+}

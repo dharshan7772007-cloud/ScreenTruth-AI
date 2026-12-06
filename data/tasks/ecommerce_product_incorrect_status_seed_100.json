@@ -1,0 +1,15 @@
+{
+  "task_id": "ecommerce_product_incorrect_status_seed_100",
+  "template_name": "ecommerce_product",
+  "defect_type": "incorrect_status",
+  "difficulty": "easy",
+  "layout_variant": "standard",
+  "visual_variations": [],
+  "question": "Does the stock availability badge match the inventory count shown on the page?",
+  "expected_answer": "No. The badge displays 'Out of Stock' instead of 'In Stock' even though units are ready to ship.",
+  "screenshot_path": "data/tasks/ecommerce_product_incorrect_status_seed_100.png",
+  "random_seed": 100,
+  "affected_element": "Stock Availability Badge",
+  "correct_value": "In Stock",
+  "displayed_value": "Out of Stock"
+}

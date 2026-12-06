@@ -1,0 +1,21 @@
+{
+  "task_id": "hotel_booking_overlapping_text_seed_500",
+  "template_name": "hotel_booking",
+  "defect_type": "overlapping_text",
+  "difficulty": "hard",
+  "layout_variant": "dense_summary",
+  "visual_variations": [
+    "layout:dense_summary",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude",
+    "complex_multi_part_question"
+  ],
+  "question": "Inspect the hotel header area: which heading and subtitle text elements visibly overlap, if any?",
+  "expected_answer": "Overlap detected: The Hotel Location subtitle visibly overlaps the Hotel Name heading.",
+  "screenshot_path": "data/tasks/hotel_booking_overlapping_text_seed_500.png",
+  "random_seed": 500,
+  "affected_element": "Hotel Name and Location subtitle",
+  "correct_value": "No overlap; Hotel Name and Location subtitle are cleanly separated",
+  "displayed_value": "Hotel Location subtitle visibly overlaps the Hotel Name heading"
+}

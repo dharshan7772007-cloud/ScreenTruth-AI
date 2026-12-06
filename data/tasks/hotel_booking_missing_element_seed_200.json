@@ -1,0 +1,18 @@
+{
+  "task_id": "hotel_booking_missing_element_seed_200",
+  "template_name": "hotel_booking",
+  "defect_type": "missing_element",
+  "difficulty": "medium",
+  "layout_variant": "price_left",
+  "visual_variations": [
+    "layout:price_left",
+    "similar_distractor_elements"
+  ],
+  "question": "Is the 'Reserve Now' button visible on the hotel booking card?",
+  "expected_answer": "No. The 'Reserve Now' button is missing from the booking summary card.",
+  "screenshot_path": "data/tasks/hotel_booking_missing_element_seed_200.png",
+  "random_seed": 200,
+  "affected_element": "Reserve Now button",
+  "correct_value": "Visible ('Reserve Now' booking button present)",
+  "displayed_value": "Missing ('Reserve Now' button absent from booking card)"
+}

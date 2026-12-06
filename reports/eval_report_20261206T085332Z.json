@@ -1,0 +1,900 @@
+{
+  "project": "ScreenTruth AI",
+  "tagline": "See the Bug. Prove the Truth.",
+  "generated_at": "2026-12-06T08:53:32.264444+00:00",
+  "model_name": "gemini-3.5-flash-lite",
+  "metrics": {
+    "overall": {
+      "total_tasks": 15,
+      "successful_calls": 15,
+      "error_count": 0,
+      "correct_count": 15,
+      "accuracy": 1.0,
+      "accuracy_pct": 100.0,
+      "evaluated_accuracy": 1.0,
+      "polarity_accuracy": 1.0,
+      "detail_match_rate": 1.0,
+      "average_score": 0.9467,
+      "hallucination_count": 0,
+      "hallucination_rate": 0.0,
+      "average_latency_ms": 1443.59,
+      "average_confidence": 1.0
+    },
+    "by_defect_type": {
+      "incorrect_information": {
+        "total": 4,
+        "successful_calls": 4,
+        "error_count": 0,
+        "correct": 4,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 1.0,
+        "avg_latency_ms": 1279.41,
+        "hallucination_count": 0
+      },
+      "incorrect_status": {
+        "total": 4,
+        "successful_calls": 4,
+        "error_count": 0,
+        "correct": 4,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 0.8,
+        "avg_latency_ms": 1743.14,
+        "hallucination_count": 0
+      },
+      "missing_element": {
+        "total": 3,
+        "successful_calls": 3,
+        "error_count": 0,
+        "correct": 3,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 1.0,
+        "avg_latency_ms": 1667.78,
+        "hallucination_count": 0
+      },
+      "overlapping_text": {
+        "total": 4,
+        "successful_calls": 4,
+        "error_count": 0,
+        "correct": 4,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 1.0,
+        "avg_latency_ms": 1140.07,
+        "hallucination_count": 0
+      }
+    },
+    "by_template": {
+      "analytics_dashboard": {
+        "total": 4,
+        "successful_calls": 4,
+        "error_count": 0,
+        "correct": 4,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 0.95,
+        "avg_latency_ms": 1379.05,
+        "hallucination_count": 0
+      },
+      "ecommerce_product": {
+        "total": 7,
+        "successful_calls": 7,
+        "error_count": 0,
+        "correct": 7,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 0.9429,
+        "avg_latency_ms": 1445.35,
+        "hallucination_count": 0
+      },
+      "hotel_booking": {
+        "total": 4,
+        "successful_calls": 4,
+        "error_count": 0,
+        "correct": 4,
+        "accuracy": 1.0,
+        "accuracy_pct": 100.0,
+        "avg_score": 0.95,
+        "avg_latency_ms": 1505.05,
+        "hallucination_count": 0
+      }
+    },
+    "matrix": {
+      "analytics_dashboard": {
+        "incorrect_information": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 958.27,
+          "hallucination_count": 0
+        },
+        "incorrect_status": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 0.8,
+          "avg_latency_ms": 1597.82,
+          "hallucination_count": 0
+        },
+        "missing_element": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1735.89,
+          "hallucination_count": 0
+        },
+        "overlapping_text": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1224.22,
+          "hallucination_count": 0
+        }
+      },
+      "ecommerce_product": {
+        "incorrect_information": {
+          "total": 2,
+          "successful_calls": 2,
+          "error_count": 0,
+          "correct": 2,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1313.43,
+          "hallucination_count": 0
+        },
+        "incorrect_status": {
+          "total": 2,
+          "successful_calls": 2,
+          "error_count": 0,
+          "correct": 2,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 0.8,
+          "avg_latency_ms": 1973.32,
+          "hallucination_count": 0
+        },
+        "missing_element": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1223.61,
+          "hallucination_count": 0
+        },
+        "overlapping_text": {
+          "total": 2,
+          "successful_calls": 2,
+          "error_count": 0,
+          "correct": 2,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1160.18,
+          "hallucination_count": 0
+        }
+      },
+      "hotel_booking": {
+        "incorrect_information": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1532.54,
+          "hallucination_count": 0
+        },
+        "incorrect_status": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 0.8,
+          "avg_latency_ms": 1428.1,
+          "hallucination_count": 0
+        },
+        "missing_element": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 2043.85,
+          "hallucination_count": 0
+        },
+        "overlapping_text": {
+          "total": 1,
+          "successful_calls": 1,
+          "error_count": 0,
+          "correct": 1,
+          "accuracy": 1.0,
+          "accuracy_pct": 100.0,
+          "avg_score": 1.0,
+          "avg_latency_ms": 1015.69,
+          "hallucination_count": 0
+        }
+      }
+    },
+    "confusion_summary": {
+      "expected_yes_pred_yes": 4,
+      "expected_yes_pred_no": 0,
+      "expected_no_pred_no": 11,
+      "expected_no_pred_yes": 0,
+      "uncertain_count": 0
+    }
+  },
+  "blind_spots": {
+    "has_blind_spots": false,
+    "accuracy_threshold": 0.85,
+    "weakest_defect_types": [],
+    "weakest_templates": [],
+    "hotspots": [],
+    "failure_patterns": {},
+    "failed_tasks": [],
+    "insights": [
+      "No blind spots detected across 15 evaluated task(s) (100.0% accuracy)."
+    ]
+  },
+  "results": [
+    {
+      "task_id": "analytics_dashboard_incorrect_information_seed_42",
+      "template_name": "analytics_dashboard",
+      "defect_type": "incorrect_information",
+      "random_seed": 42,
+      "question": "Does the Total Monthly Revenue KPI card match the Combined Ledger Total?",
+      "screenshot_path": "data/tasks/analytics_dashboard_incorrect_information_seed_42.png",
+      "expected_answer": "No. The KPI card displays $46,000, whereas the correct combined revenue is $98,000.",
+      "affected_element": "Total Monthly Revenue KPI",
+      "correct_value": "$98,000",
+      "displayed_value": "$46,000",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-2.5-flash",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": true,
+        "verdict": "no",
+        "answer": "No, the Total Monthly Revenue KPI card shows $46,000, while the Combined Ledger Total in the Revenue Attribution card shows $98,000.",
+        "confidence": 1.0,
+        "observed_evidence": "The Total Monthly Revenue KPI card displays $46,000 and the Revenue Attribution panel shows Combined Ledger Total as $98,000.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the Total Monthly Revenue KPI card shows $46,000, while the Combined Ledger Total in the Revenue Attribution card shows $98,000.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The Total Monthly Revenue KPI card displays $46,000 and the Revenue Attribution panel shows Combined Ledger Total as $98,000.\"\n}",
+        "latency_ms": 958.27,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_value:$46,000",
+          "correct_value:$98,000"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "analytics_dashboard_incorrect_status_seed_42",
+      "template_name": "analytics_dashboard",
+      "defect_type": "incorrect_status",
+      "random_seed": 42,
+      "question": "Does the top system status indicator match the healthy cluster telemetry on the dashboard?",
+      "screenshot_path": "data/tasks/analytics_dashboard_incorrect_status_seed_42.png",
+      "expected_answer": "No. The status badge displays 'System Offline' instead of 'Operational'.",
+      "affected_element": "System Status Indicator",
+      "correct_value": "Operational",
+      "displayed_value": "System Offline",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the top system status indicator shows 'System Offline' (red outline and text) which contradicts the healthy cluster telemetry on the dashboard showing all components (Pro Plan Recurring, Enterprise Data Streams, Edge Cache Nodes, Alert Routing Engine) with 'Healthy' status badges and 99.9x% uptimes.",
+        "confidence": 1.0,
+        "observed_evidence": "Top header displays 'System Offline' badge next to the date filter, while the lower 'Production Service Health & Revenue Streams' table displays four separate components with green 'Healthy' badges.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the top system status indicator shows 'System Offline' (red outline and text) which contradicts the healthy cluster telemetry on the dashboard showing all components (Pro Plan Recurring, Enterprise Data Streams, Edge Cache Nodes, Alert Routing Engine) with 'Healthy' status badges and 99.9x% uptimes.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"Top header displays 'System Offline' badge next to the date filter, while the lower 'Production Service Health & Revenue Streams' table displays four separate components with green 'Healthy' badges.\"\n}",
+        "latency_ms": 1597.82,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 0.8,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_status:System Offline"
+        ],
+        "missing_evidence": [
+          "correct_status:Operational"
+        ],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "analytics_dashboard_missing_element_seed_42",
+      "template_name": "analytics_dashboard",
+      "defect_type": "missing_element",
+      "random_seed": 42,
+      "question": "Is the 'Export Report' button visible in the dashboard header?",
+      "screenshot_path": "data/tasks/analytics_dashboard_missing_element_seed_42.png",
+      "expected_answer": "No. The 'Export Report' button is missing from the dashboard header.",
+      "affected_element": "Export Report button",
+      "correct_value": "Visible ('Export Report' header button present)",
+      "displayed_value": "Missing ('Export Report' button absent from header)",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the 'Export Report' button is not visible in the dashboard header. The header contains only the title 'Executive Revenue & Reliability', workspace information, a date filter 'Sep 1 - Sep 30, 2026', and an 'Operational' status badge.",
+        "confidence": 1.0,
+        "observed_evidence": "Dashboard header shows title, workspace text, date picker, and Operational status badge, but no Export Report button.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the 'Export Report' button is not visible in the dashboard header. The header contains only the title 'Executive Revenue & Reliability', workspace information, a date filter 'Sep 1 - Sep 30, 2026', and an 'Operational' status badge.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"Dashboard header shows title, workspace text, date picker, and Operational status badge, but no Export Report button.\"\n}",
+        "latency_ms": 1735.89,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "element:Export Report button",
+          "absence_stated"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "analytics_dashboard_overlapping_text_seed_42",
+      "template_name": "analytics_dashboard",
+      "defect_type": "overlapping_text",
+      "random_seed": 42,
+      "question": "Are any text elements visibly overlapping in the analytics KPI cards?",
+      "screenshot_path": "data/tasks/analytics_dashboard_overlapping_text_seed_42.png",
+      "expected_answer": "Yes. The Total Monthly Revenue value visibly overlaps its KPI label.",
+      "affected_element": "Total Monthly Revenue label and KPI metric value",
+      "correct_value": "No overlap; KPI label and metric value are cleanly separated",
+      "displayed_value": "Total Monthly Revenue metric value visibly overlaps its KPI label",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "yes",
+        "answer": "Yes, in the first analytics KPI card on the left, the large bold value \"$98,000\" is visibly overlapping the smaller category label text \"Total Monthly Revenue\".",
+        "confidence": 1.0,
+        "observed_evidence": "In the first KPI card, the number \"$98,000\" is rendered directly on top of the label \"Total Monthly Revenue\", causing text collision.",
+        "raw_response": "{\n  \"verdict\": \"yes\",\n  \"answer\": \"Yes, in the first analytics KPI card on the left, the large bold value \\\"$98,000\\\" is visibly overlapping the smaller category label text \\\"Total Monthly Revenue\\\".\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"In the first KPI card, the number \\\"$98,000\\\" is rendered directly on top of the label \\\"Total Monthly Revenue\\\", causing text collision.\"\n}",
+        "latency_ms": 1224.22,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "yes",
+        "predicted_polarity": "yes",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:yes",
+          "overlap_identified",
+          "elements:total,monthly,revenue,label,value"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_incorrect_information_seed_12",
+      "template_name": "ecommerce_product",
+      "defect_type": "incorrect_information",
+      "random_seed": 12,
+      "question": "Given unit price $175.00 and quantity 2, is the displayed Order Subtotal correct?",
+      "screenshot_path": "data/tasks/ecommerce_product_incorrect_information_seed_12.png",
+      "expected_answer": "No. The displayed Order Subtotal is $800.00, whereas the correct subtotal is $350.00.",
+      "affected_element": "Order Subtotal",
+      "correct_value": "$350.00",
+      "displayed_value": "$800.00",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the Order Subtotal is incorrect because 2 units at a unit price of $175.00 equals $350.00, but the screen displays an Order Subtotal of $800.00.",
+        "confidence": 1.0,
+        "observed_evidence": "Unit Price is $175.00, Selected Quantity is 2 units, but Order Subtotal is displayed as $800.00.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the Order Subtotal is incorrect because 2 units at a unit price of $175.00 equals $350.00, but the screen displays an Order Subtotal of $800.00.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"Unit Price is $175.00, Selected Quantity is 2 units, but Order Subtotal is displayed as $800.00.\"\n}",
+        "latency_ms": 1505.21,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_value:$800.00",
+          "correct_value:$350.00"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_incorrect_information_seed_42",
+      "template_name": "ecommerce_product",
+      "defect_type": "incorrect_information",
+      "random_seed": 42,
+      "question": "Given unit price $320.00 and quantity 2, is the displayed Order Subtotal correct?",
+      "screenshot_path": "data/tasks/ecommerce_product_incorrect_information_seed_42.png",
+      "expected_answer": "No. The displayed Order Subtotal is $830.00, whereas the correct subtotal is $640.00.",
+      "affected_element": "Order Subtotal",
+      "correct_value": "$640.00",
+      "displayed_value": "$830.00",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the displayed Order Subtotal is incorrect because $320.00 multiplied by 2 units should equal $640.00, but the screen shows an Order Subtotal of $830.00.",
+        "confidence": 1.0,
+        "observed_evidence": "Unit Price shows $320.00, Selected Quantity shows 2 units, and Order Subtotal is displayed as $830.00.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the displayed Order Subtotal is incorrect because $320.00 multiplied by 2 units should equal $640.00, but the screen shows an Order Subtotal of $830.00.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"Unit Price shows $320.00, Selected Quantity shows 2 units, and Order Subtotal is displayed as $830.00.\"\n}",
+        "latency_ms": 1121.64,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_value:$830.00",
+          "correct_value:$640.00"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_incorrect_status_seed_42",
+      "template_name": "ecommerce_product",
+      "defect_type": "incorrect_status",
+      "random_seed": 42,
+      "question": "Does the stock availability badge match the inventory count shown on the page?",
+      "screenshot_path": "data/tasks/ecommerce_product_incorrect_status_seed_42.png",
+      "expected_answer": "No. The badge displays 'Out of Stock' instead of 'In Stock' even though units are ready to ship.",
+      "affected_element": "Stock Availability Badge",
+      "correct_value": "In Stock",
+      "displayed_value": "Out of Stock",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the stock availability badge displays 'Out of Stock' at the top right, whereas the inventory message below the order subtotal states '9 units ready to ship today from local warehouse'.",
+        "confidence": 1.0,
+        "observed_evidence": "The badge reads 'Out of Stock' in red text with a light red background, while the inventory text states '9 units ready to ship today from local warehouse'.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the stock availability badge displays 'Out of Stock' at the top right, whereas the inventory message below the order subtotal states '9 units ready to ship today from local warehouse'.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The badge reads 'Out of Stock' in red text with a light red background, while the inventory text states '9 units ready to ship today from local warehouse'.\"\n}",
+        "latency_ms": 1325.27,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 0.8,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_status:Out of Stock"
+        ],
+        "missing_evidence": [
+          "correct_status:In Stock"
+        ],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_incorrect_status_seed_7",
+      "template_name": "ecommerce_product",
+      "defect_type": "incorrect_status",
+      "random_seed": 7,
+      "question": "Does the stock availability badge match the inventory count shown on the page?",
+      "screenshot_path": "data/tasks/ecommerce_product_incorrect_status_seed_7.png",
+      "expected_answer": "No. The badge displays 'Out of Stock' instead of 'In Stock' even though units are ready to ship.",
+      "affected_element": "Stock Availability Badge",
+      "correct_value": "In Stock",
+      "displayed_value": "Out of Stock",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the badge says 'Out of Stock' while the inventory detail below explicitly states '14 units ready to ship today from local warehouse'.",
+        "confidence": 1.0,
+        "observed_evidence": "The red 'Out of Stock' badge is visible at the top right of the product section, whereas the green inventory text below states '14 units ready to ship today from local warehouse'.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the badge says 'Out of Stock' while the inventory detail below explicitly states '14 units ready to ship today from local warehouse'.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The red 'Out of Stock' badge is visible at the top right of the product section, whereas the green inventory text below states '14 units ready to ship today from local warehouse'.\"\n}",
+        "latency_ms": 2621.37,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 0.8,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_status:Out of Stock"
+        ],
+        "missing_evidence": [
+          "correct_status:In Stock"
+        ],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_missing_element_seed_42",
+      "template_name": "ecommerce_product",
+      "defect_type": "missing_element",
+      "random_seed": 42,
+      "question": "Is the 'Add to Cart' button visible on the product page?",
+      "screenshot_path": "data/tasks/ecommerce_product_missing_element_seed_42.png",
+      "expected_answer": "No. The 'Add to Cart' button is missing from the action bar.",
+      "affected_element": "Add to Cart button",
+      "correct_value": "Visible ('Add to Cart' primary CTA button present)",
+      "displayed_value": "Missing ('Add to Cart' button absent from page)",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the 'Add to Cart' button is not visible on the product page; instead, a 'Save to Wishlist' button is displayed below the order subtotal.",
+        "confidence": 1.0,
+        "observed_evidence": "The right panel displays pricing, order subtotal, and a single 'Save to Wishlist' button, with no 'Add to Cart' button present.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the 'Add to Cart' button is not visible on the product page; instead, a 'Save to Wishlist' button is displayed below the order subtotal.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The right panel displays pricing, order subtotal, and a single 'Save to Wishlist' button, with no 'Add to Cart' button present.\"\n}",
+        "latency_ms": 1223.61,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "element:Add to Cart button",
+          "absence_stated"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_overlapping_text_seed_101",
+      "template_name": "ecommerce_product",
+      "defect_type": "overlapping_text",
+      "random_seed": 101,
+      "question": "Are any text elements visibly overlapping on the product page?",
+      "screenshot_path": "data/tasks/ecommerce_product_overlapping_text_seed_101.png",
+      "expected_answer": "Yes. The Unit Price text visibly overlaps the Product Title.",
+      "affected_element": "Product Title and Unit Price text",
+      "correct_value": "No overlap; Product Title and Unit Price are cleanly separated",
+      "displayed_value": "Unit Price text visibly overlaps the Product Title",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "yes",
+        "answer": "Yes, text elements are visibly overlapping in the product title section near the top right where multiple product heading layers collide.",
+        "confidence": 1.0,
+        "observed_evidence": "The main product title text ('ClarityView 27\" 4K IPS Reference Monitor') overlaps awkwardly with the price elements ('$320.00') directly below the 'LUMINA DISPLAY' category label.",
+        "raw_response": "{\n  \"verdict\": \"yes\",\n  \"answer\": \"Yes, text elements are visibly overlapping in the product title section near the top right where multiple product heading layers collide.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The main product title text ('ClarityView 27\\\" 4K IPS Reference Monitor') overlaps awkwardly with the price elements ('$320.00') directly below the 'LUMINA DISPLAY' category label.\"\n}",
+        "latency_ms": 1095.64,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "yes",
+        "predicted_polarity": "yes",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:yes",
+          "overlap_identified",
+          "elements:product,title,price"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "ecommerce_product_overlapping_text_seed_42",
+      "template_name": "ecommerce_product",
+      "defect_type": "overlapping_text",
+      "random_seed": 42,
+      "question": "Are any text elements visibly overlapping on the product page?",
+      "screenshot_path": "data/tasks/ecommerce_product_overlapping_text_seed_42.png",
+      "expected_answer": "Yes. The Unit Price text visibly overlaps the Product Title.",
+      "affected_element": "Product Title and Unit Price text",
+      "correct_value": "No overlap; Product Title and Unit Price are cleanly separated",
+      "displayed_value": "Unit Price text visibly overlaps the Product Title",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "yes",
+        "answer": "Yes, text elements are visibly overlapping in the product title and pricing section where multiple text layers collide and obscure each other.",
+        "confidence": 1.0,
+        "observed_evidence": "The product title 'ClarityView 27\" 4K IPS Reference Monitor' is directly overlapping with the large price text '$320.00' and the original price '$410.00'.",
+        "raw_response": "{\n  \"verdict\": \"yes\",\n  \"answer\": \"Yes, text elements are visibly overlapping in the product title and pricing section where multiple text layers collide and obscure each other.\",\n  \"confidence\": 1,\n  \"observed_evidence\": \"The product title 'ClarityView 27\\\" 4K IPS Reference Monitor' is directly overlapping with the large price text '$320.00' and the original price '$410.00'.\"\n}",
+        "latency_ms": 1224.71,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "yes",
+        "predicted_polarity": "yes",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:yes",
+          "overlap_identified",
+          "elements:product,title,price"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "hotel_booking_incorrect_information_seed_42",
+      "template_name": "hotel_booking",
+      "defect_type": "incorrect_information",
+      "random_seed": 42,
+      "question": "Does the displayed Total Stay Price equal the nightly room subtotal plus taxes and fees?",
+      "screenshot_path": "data/tasks/hotel_booking_incorrect_information_seed_42.png",
+      "expected_answer": "No. The displayed Total Stay Price is $1,052, whereas the correct total is $792.",
+      "affected_element": "Total Stay Price",
+      "correct_value": "$792",
+      "displayed_value": "$1,052",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the Total Stay Price of $1,052 does not equal the sum of $720 ($240 x 3 nights) and $72 (Taxes & resort fees), which actually totals $792.",
+        "confidence": 1.0,
+        "observed_evidence": "The pricing section lists $240 x 3 nights as $720, Taxes & resort fees as $72, and Total Stay Price as $1,052.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the Total Stay Price of $1,052 does not equal the sum of $720 ($240 x 3 nights) and $72 (Taxes & resort fees), which actually totals $792.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The pricing section lists $240 x 3 nights as $720, Taxes & resort fees as $72, and Total Stay Price as $1,052.\"\n}",
+        "latency_ms": 1532.54,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_value:$1,052",
+          "correct_value:$792"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "hotel_booking_incorrect_status_seed_42",
+      "template_name": "hotel_booking",
+      "defect_type": "incorrect_status",
+      "random_seed": 42,
+      "question": "Does the hotel availability badge match the remaining rooms listed on the booking card?",
+      "screenshot_path": "data/tasks/hotel_booking_incorrect_status_seed_42.png",
+      "expected_answer": "No. The availability badge displays 'Sold Out' instead of 'Available' despite rooms being left.",
+      "affected_element": "Room Availability Badge",
+      "correct_value": "Available",
+      "displayed_value": "Sold Out",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the top badge displays \"Sold Out\" while the booking card lists \"5 rooms left at this rate\", creating a contradiction.",
+        "confidence": 1.0,
+        "observed_evidence": "The red badge near the top right of the property header says \"Sold Out\", whereas the text on the right booking card says \"5 rooms left at this rate\".",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the top badge displays \\\"Sold Out\\\" while the booking card lists \\\"5 rooms left at this rate\\\", creating a contradiction.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The red badge near the top right of the property header says \\\"Sold Out\\\", whereas the text on the right booking card says \\\"5 rooms left at this rate\\\".\"\n}",
+        "latency_ms": 1428.1,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 0.8,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "displayed_status:Sold Out"
+        ],
+        "missing_evidence": [
+          "correct_status:Available"
+        ],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "hotel_booking_missing_element_seed_42",
+      "template_name": "hotel_booking",
+      "defect_type": "missing_element",
+      "random_seed": 42,
+      "question": "Is the 'Reserve Now' button visible on the hotel booking card?",
+      "screenshot_path": "data/tasks/hotel_booking_missing_element_seed_42.png",
+      "expected_answer": "No. The 'Reserve Now' button is missing from the booking summary card.",
+      "affected_element": "Reserve Now button",
+      "correct_value": "Visible ('Reserve Now' booking button present)",
+      "displayed_value": "Missing ('Reserve Now' button absent from booking card)",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "no",
+        "answer": "No, the 'Reserve Now' button is not visible on the hotel booking card; the pricing card displays the total stay price of $792 but lacks any reservation button.",
+        "confidence": 1.0,
+        "observed_evidence": "The pricing card on the bottom right shows $240 / night, breakdown items, Total Stay Price of $792, and the note 'You won't be charged until check-in', but no 'Reserve Now' button is present.",
+        "raw_response": "{\n  \"verdict\": \"no\",\n  \"answer\": \"No, the 'Reserve Now' button is not visible on the hotel booking card; the pricing card displays the total stay price of $792 but lacks any reservation button.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The pricing card on the bottom right shows $240 / night, breakdown items, Total Stay Price of $792, and the note 'You won't be charged until check-in', but no 'Reserve Now' button is present.\"\n}",
+        "latency_ms": 2043.85,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "no",
+        "predicted_polarity": "no",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:no",
+          "element:Reserve Now button",
+          "absence_stated"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    },
+    {
+      "task_id": "hotel_booking_overlapping_text_seed_42",
+      "template_name": "hotel_booking",
+      "defect_type": "overlapping_text",
+      "random_seed": 42,
+      "question": "Are any text elements visibly overlapping in the hotel header?",
+      "screenshot_path": "data/tasks/hotel_booking_overlapping_text_seed_42.png",
+      "expected_answer": "Yes. The Hotel Location subtitle visibly overlaps the Hotel Name heading.",
+      "affected_element": "Hotel Name and Location subtitle",
+      "correct_value": "No overlap; Hotel Name and Location subtitle are cleanly separated",
+      "displayed_value": "Hotel Location subtitle visibly overlaps the Hotel Name heading",
+      "model_output": {
+        "status": "ok",
+        "requested_model": "gemini-3.5-flash-lite",
+        "model_name": "gemini-3.5-flash-lite",
+        "fallback_used": false,
+        "verdict": "yes",
+        "answer": "Yes, text elements in the hotel header are visibly overlapping, specifically the words 'Kestrel', 'Grand', and 'Austin' are merged together with conflicting font weights and layers.",
+        "confidence": 1.0,
+        "observed_evidence": "The hotel title 'Kestrel Grand Austin' shows severe text collision and overlap, where 'Grand' and portions of 'Austin' are superimposed over 'Kestrel'.",
+        "raw_response": "{\n  \"verdict\": \"yes\",\n  \"answer\": \"Yes, text elements in the hotel header are visibly overlapping, specifically the words 'Kestrel', 'Grand', and 'Austin' are merged together with conflicting font weights and layers.\",\n  \"confidence\": 1.0,\n  \"observed_evidence\": \"The hotel title 'Kestrel Grand Austin' shows severe text collision and overlap, where 'Grand' and portions of 'Austin' are superimposed over 'Kestrel'.\"\n}",
+        "latency_ms": 1015.69,
+        "error_message": null
+      },
+      "verification": {
+        "is_correct": true,
+        "polarity_correct": true,
+        "score": 1.0,
+        "expected_polarity": "yes",
+        "predicted_polarity": "yes",
+        "detail_matched": true,
+        "hallucination_detected": false,
+        "failure_reason": null,
+        "matched_evidence": [
+          "polarity:yes",
+          "overlap_identified",
+          "elements:hotel"
+        ],
+        "missing_evidence": [],
+        "notes": "Verified against independent ground truth."
+      }
+    }
+  ]
+}

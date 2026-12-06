@@ -1,0 +1,19 @@
+{
+  "task_id": "ecommerce_product_missing_element_seed_300",
+  "template_name": "ecommerce_product",
+  "defect_type": "missing_element",
+  "difficulty": "medium",
+  "layout_variant": "compact_stacked",
+  "visual_variations": [
+    "layout:compact_stacked",
+    "similar_distractor_elements",
+    "small_low_contrast_labels"
+  ],
+  "question": "Is the 'Add to Cart' button visible on the product page?",
+  "expected_answer": "No. The 'Add to Cart' button is missing from the action bar.",
+  "screenshot_path": "data/tasks/ecommerce_product_missing_element_seed_300.png",
+  "random_seed": 300,
+  "affected_element": "Add to Cart button",
+  "correct_value": "Visible ('Add to Cart' primary CTA button present)",
+  "displayed_value": "Missing ('Add to Cart' button absent from page)"
+}

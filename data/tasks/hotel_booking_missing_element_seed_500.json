@@ -1,0 +1,21 @@
+{
+  "task_id": "hotel_booking_missing_element_seed_500",
+  "template_name": "hotel_booking",
+  "defect_type": "missing_element",
+  "difficulty": "hard",
+  "layout_variant": "dense_summary",
+  "visual_variations": [
+    "layout:dense_summary",
+    "similar_distractor_elements",
+    "small_low_contrast_labels",
+    "subtle_defect_magnitude",
+    "complex_multi_part_question"
+  ],
+  "question": "Which primary booking confirmation button is missing from the hotel price summary card, and what alternative actions are displayed?",
+  "expected_answer": "Missing element: The 'Reserve Now' button is missing from the hotel booking summary card.",
+  "screenshot_path": "data/tasks/hotel_booking_missing_element_seed_500.png",
+  "random_seed": 500,
+  "affected_element": "Reserve Now button",
+  "correct_value": "Visible ('Reserve Now' booking button present)",
+  "displayed_value": "Missing ('Reserve Now' button absent from booking card)"
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "ecommerce_product_incorrect_information_seed_100",
+  "template_name": "ecommerce_product",
+  "defect_type": "incorrect_information",
+  "difficulty": "easy",
+  "layout_variant": "standard",
+  "visual_variations": [],
+  "question": "Given unit price $175.00 and quantity 2, is the displayed Order Subtotal correct?",
+  "expected_answer": "No. The displayed Order Subtotal is $540.00, whereas the correct subtotal is $350.00.",
+  "screenshot_path": "data/tasks/ecommerce_product_incorrect_information_seed_100.png",
+  "random_seed": 100,
+  "affected_element": "Order Subtotal",
+  "correct_value": "$350.00",
+  "displayed_value": "$540.00"
+}
